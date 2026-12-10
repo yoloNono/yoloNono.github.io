@@ -1,11 +1,11 @@
 //Import What I need
-import { Sprites } from "./classes.js";
-import { Player } from "./classes.js";
-import { Enemy } from "./classes.js";
-import { Bullet } from "./classes.js";
-import { Heart } from "./classes.js";
-import { Range } from "./classes.js";
-import { Upgrade } from "./classes.js";
+import { Sprites } from "./stopped_classes.js";
+import { Player } from "./stopped_classes.js";
+import { Enemy } from "./stopped_classes.js";
+import { Bullet } from "./stopped_classes.js";
+import { Heart } from "./stopped_classes.js";
+import { Range } from "./stopped_classes.js";
+import { Upgrade } from "./stopped_classes.js";
 
 const canvas = document.querySelector("canvas");
 export const c = canvas.getContext("2d");
