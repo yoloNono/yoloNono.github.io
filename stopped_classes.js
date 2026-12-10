@@ -1,4 +1,4 @@
-import { c } from "./main.js";
+import { c } from "./stopped_main.js";
 
 export class Sprites {
   constructor(x, y, width, height, color) {
